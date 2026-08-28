@@ -1,6 +1,6 @@
 # CorpPortal - Vista Inicio (React)
 
-Migración a React de la vista **Inicio** del sitio [CorpPortal](https://web-dos-primer-momento.vercel.app/), como parte del Primer Momento de Web 2. El enfoque del ejercicio es la componentización de la interfaz.
+Migración a React de la vista **Inicio** del sitio [CorpPortal](https://web-dos-primer-momento.vercel.app/), como parte del Primer Momento de Web 2. 
 
 ## Requisitos
 
@@ -43,4 +43,3 @@ src/
 ## Notas
 
 - Solo se migró la vista **Inicio**, según la asignación individual del ejercicio.
-- Los datos (navegación, características, noticias) están simulados en `src/database/mock.js` y se renderizan mediante `.map()`, siguiendo el mismo patrón usado en el proyecto de referencia de maquetación.
